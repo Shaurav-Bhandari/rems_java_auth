@@ -24,7 +24,7 @@ spring:
 
   data:
     mongodb:
-      uri: mongodb+srv://mongos:2N9BEJjhWhiIlBcv@refreshtoken.au9yzsc.mongodb.net/?appName=RefreshToken
+      uri: SUKCERS NIGGA
 
   flyway:
     enabled: true
